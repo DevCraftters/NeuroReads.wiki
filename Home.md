@@ -8,5 +8,5 @@ With NeuroReads, users can:<br>
 ● Post updates and thoughts to connect with other readers <br>
 ● Track their reading progress, including completed and currently reading lists<br>
 ● Discover and recommend books through a vibrant social feed<br>
-Whether the users are reflecting on their latest read, finding their next favorite book, or connecting with others who share their passion, NeuroReads makes reading more personal, social, and engaging. Built with modern web technologies, the platform is designed to be fast, accessible, and scalable - perfect for casual readers and book enthusiasts alike.
+<br><br>Whether the users are reflecting on their latest read, finding their next favorite book, or connecting with others who share their passion, NeuroReads makes reading more personal, social, and engaging. Built with modern web technologies, the platform is designed to be fast, accessible, and scalable - perfect for casual readers and book enthusiasts alike.
 
