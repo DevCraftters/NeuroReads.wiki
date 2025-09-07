@@ -1,7 +1,7 @@
-# Welcome to the NeuroReads wiki!# 
+# Welcome to the NeuroReads wiki!
 
-## NeuroReads is a modern, community-driven platform built for readers who want more than just a place to track books. Inspired by platforms like Goodreads, it’s designed to enhance the reading experience by combining digital reading, personal journaling, and social interaction — all in one space.With NeuroReads.<br>
-users can:<br>
+## NeuroReads is a modern, community-driven platform built for readers who want more than just a place to track books. Inspired by platforms like Goodreads, it’s designed to enhance the reading experience by combining digital reading, personal journaling, and social interaction — all in one space.<br>
+With NeuroReads, users can:<br>
 ● Register and log in securely <br>
 ● Read books online in EPUB or PDF format using built-in viewers <br>
 ● Share reviews, journal entries, and personal reflections <br>
