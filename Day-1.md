@@ -5,9 +5,11 @@
 Duration: 10 minutes<br>
 
 Three major activities we have to deal so far in the first sprint:<br>
+<body>
 1.	Sequence diagram<br>
 2.	Component Diagram<br>
 3.	UI/UX design using Figma<br>
+</body>
 
 Next to do in pipeline:<br>
 1.	Sequence diagram<br>
